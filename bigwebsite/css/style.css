@@ -1,0 +1,59 @@
+body {
+  min-height: 2500px;
+  min-width: 2500px;
+  overflow: auto;
+  background: rgb(173, 222, 175);
+  position: relative;
+}
+#Header {
+    color: red;
+    text-align:center;
+    
+}
+div {
+    border: 3px solid rgb(38, 63, 45);
+    width: 700px;
+    height: 30px;
+    padding: 5px;
+    background-color: white;
+    color: rgb(78, 84, 55);
+    opacity: 70%;
+    position: absolute;
+    right: 0;
+    bottom:0;
+    text-align: center;
+
+}
+span{
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: red;
+    font-family: monospace;
+    text-decoration: line-through;
+}
+.embarrassed {
+    color: rgb(50, 56, 53);
+    font-size: 14px;
+    text-align: right;
+    font-weight: 600;
+    font-style: italic;
+}
+img {
+    position: absolute;
+    left:0;
+    bottom:0;
+    width:150px;
+    z-index:1;
+}
+.surprise{
+    position:absolute;
+    left:0;
+    bottom:190px;
+    z-index:2;
+    color:red;
+    text-align: left;
+    opacity: 100;
+    border: 0cap;
+    background-color: unset;
+    width: 165px;
+}
