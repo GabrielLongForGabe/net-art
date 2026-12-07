@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+}
+
+.background {
+    background-image: url("clipboard.png") ;
+    background-position: center-center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    z-index: 1;
+    width: 100vw;
+    height: 100vh
+}
+
+.note1 {
+  background-image: url("stickynote.png") ;
+  height: 300px;
+  width: 300px;
+  position:absolute;
+  background-size: cover;
+  font-family: Trebuchet MS;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  font-style: italic;
+  z-index: 2;
+}
+
+.note1 {
+    animation: moveX 4s linear infinite alternate,
+      moveY 1.6s linear infinite alternate;
+    animation-play-state: paused;
+}
+
+body:hover .note1 {
+  animation-play-state: running;
+}
+
+.note1:active {
+     animation: moveX .582s linear infinite alternate,
+      moveY calc(1.6s/8) linear infinite alternate;
+
+}
+
+@keyframes moveX {
+  from { left: 0; }
+  to   { left: calc(100% - 300px); }
+}
+@keyframes moveY {
+  from { top: 0; }
+  to   { top: calc(100% - 300px); }
+}
+
+.note2 {
+  background-image: url("stickynote.png") ;
+  height: 300px;
+  width: 300px;
+  position:absolute;
+  background-size: cover;
+  font-family: Trebuchet MS;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  font-style: italic;
+  z-index: 3;
+}
+
+.note2 {
+    animation: moveX 8s linear infinite alternate,
+      moveY 3.14s linear infinite alternate;
+    animation-play-state: paused;
+}
+
+body:hover .note2 {
+  animation-play-state: running;
+}
+
+.note2:active {
+     animation: moveX .582s linear infinite alternate,
+      moveY calc(1.6s/8) linear infinite alternate;
+
+}
+
+@keyframes moveX {
+  from { left: 0; }
+  to   { left: calc(100% - 200px); }
+}
+@keyframes moveY {
+  from { top: 0; }
+  to   { top: calc(100% - 200px); }
+}
+
+.note3 {
+  background-image: url("stickynote.png") ;
+  height: 300px;
+  width: 300px;
+  position:absolute;
+  background-size: cover;
+  font-family: Trebuchet MS;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  font-style: italic;
+  z-index: 4;
+}
+
+.note3 {
+    animation: moveX 10s linear infinite alternate,
+      moveY 1.5s linear infinite alternate;
+    animation-play-state: paused;
+}
+
+body:hover .note3 {
+  animation-play-state: running;
+}
+
+.note3:active {
+     animation: moveX .582s linear infinite alternate,
+      moveY calc(1.6s/8) linear infinite alternate;
+
+}
+
+@keyframes moveX {
+  from { left: 0; }
+  to   { left: calc(100% - 300px); }
+}
+@keyframes moveY {
+  from { top: 0; }
+  to   { top: calc(100% - 300px); }
+}
+
+
