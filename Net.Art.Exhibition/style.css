@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+}
+
+div {
+display: inline-block;
+}
+
+p, h1, h2 {
+    color: brown;
+    max-width: 60vw;
+    background-color: rgb(250, 236, 236);
+    border: 10px, solid, black;
+    border-radius: 15px;
+    padding: 20px;
+
+}
+
+.background {
+    background-image: url("background.png");
+    background-position: center;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size: contain;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.mouchette {
+    background-image: url("mouchette.image.png");
+    height: 300px;
+    width: 300px;
+    position:relative;
+    background-size: cover;
+    border-radius: 60%;
+    z-index: 2;
+    object-position: center;
+    background-attachment: fixed;
+    
+}
+
+.factory {
+    background-image: url("factory.png");
+    height: 300px;
+    width: 300px;
+   position:relative;
+     border-radius: 60%;
+    z-index: 3;
+    object-position:top;
+    background-attachment: fixed;
+    object-fit:cover;
+}
+
+.church {
+    background-image: url("church.png");
+    width: 300px;
+    height: 300px;
+    position: relative;
+    z-index: 4;
+    object-position: center;
+    object-fit: cover;
+    border-radius: 60%;
+    background-attachment: fixed;
+}
