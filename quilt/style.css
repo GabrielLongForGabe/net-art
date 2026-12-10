@@ -1,0 +1,87 @@
+
+.thebigone {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    box-sizing: border-box;
+    position: absolute;
+    
+    height: 100vh;
+    width: 100vw;
+}
+
+.lucifer1 {
+    background-image: url("lucifer.1.PNG");
+    background-size: cover;
+    background-position: center;
+     height: 33vh;
+     width: 33vw;
+}
+.lucifer2 {
+    background-image: url("lucifer.2.PNG");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+  
+
+}
+.lucifer3 {
+    background-image: url("lucifer.3.PNG");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+  
+
+}
+.lucifer4 {
+    background-image: url("lucifer.4.PNG");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+   
+
+}
+.technology {
+    background-image: url("tech.finished.jpg");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+  
+
+}
+.lucifer6 {
+    background-image: url("lucifer.6.PNG");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+
+}
+.lucifer7 {
+    background-image: url("lucifer.7.PNG");
+    background-size: cover;
+    background-position: center;
+       height: 33vh;
+     width: 33vw;
+
+}
+.lucifer8 {
+    background-image: url("lucifer.8.PNG");
+    background-size: cover;
+    background-position: center;
+      height: 33vh;
+     width: 33vw;
+
+}
+.lucifer9 {
+    background-image: url("lucifer.9.PNG");
+    background-size: cover;
+    background-position: center;
+      height: 33vh;
+     width: 33vw;
+
+}
